@@ -1,0 +1,104 @@
+{
+  "profile": {
+    "name": "Daniel Solís",
+    "role": "Desarrollador full-stack",
+    "tagline": "Estudiante de Informática Empresarial en la UCR. Construyo sistemas completos — backend, frontend, móvil y CI/CD — y los dejo funcionando, no solo compilando.",
+    "location": "Guanacaste, Costa Rica",
+    "github": "https://github.com/Dann233",
+    "email": "josedanielsolis233@gmail.com",
+    "linkedin": "https://linkedin.com/in/tu-usuario"
+  },
+  "projects": [
+    {
+      "slug": "bovweight-cr",
+      "name": "BovWeight CR",
+      "status": "En producción",
+      "role": "Líder de equipo",
+      "description": "Sistema multi-repositorio para estimar el peso de ganado bovino a partir de imágenes, usando visión computacional. Pensado para productores que no tienen acceso a básculas certificadas.",
+      "highlights": [
+        "Backend en Laravel con más de 100 pruebas automatizadas en 7 suites",
+        "App móvil en Ionic/Vue y frontend web en Vue, ambos consumiendo la misma API",
+        "Microservicio de Python + Flask + YOLOv8 para la estimación de peso",
+        "Pipeline de CI/CD con GitHub Actions (PHP 8.4, SQLite para pruebas)",
+        "Rediseño del sistema de recuperación de contraseña a códigos de 6 dígitos por correo",
+        "Análisis de cumplimiento ERS completo (RF01–RF25) contra el sistema real"
+      ],
+      "stack": ["Laravel", "Vue", "Ionic", "Python", "Flask", "YOLOv8", "GitHub Actions"],
+      "links": [],
+      "featured": true
+    },
+    {
+      "slug": "ruta-del-sabor",
+      "name": "Ruta del Sabor",
+      "status": "Académico",
+      "role": "Líder de equipo",
+      "description": "Aplicación web turística sobre Costa Rica construida enteramente con Web Components nativos: sin React, sin Vue, sin build step de framework. Solo la plataforma.",
+      "highlights": [
+        "Componentes con Shadow DOM real (encapsulamiento de estilos por componente)",
+        "Arquitectura basada en ES Modules puros, sin bundler de framework",
+        "Componente DestinoCard.js con ciclo de vida completo (connectedCallback, attributeChangedCallback)"
+      ],
+      "stack": ["Web Components", "Shadow DOM", "ES Modules", "HTML5", "CSS3"],
+      "links": [],
+      "featured": true
+    },
+    {
+      "slug": "enciclopedia-moda-urbana",
+      "name": "Enciclopedia de micro-tendencias urbanas",
+      "status": "Completado",
+      "role": "Proyecto personal",
+      "description": "Enciclopedia interactiva de micro-tendencias de moda urbana, construida como proyecto personal fuera de clase y desplegada públicamente.",
+      "highlights": [
+        "React + Vite de principio a fin",
+        "Desplegado en GitHub Pages con configuración de rutas propia"
+      ],
+      "stack": ["React", "Vite", "GitHub Pages"],
+      "links": [
+        { "label": "Ver repositorio", "href": "https://github.com/Dann233" }
+      ],
+      "featured": true
+    },
+    {
+      "slug": "discostore-api",
+      "name": "DiscoStore API",
+      "status": "Académico",
+      "role": "Desarrollo individual",
+      "description": "API CRUD completa para una tienda de discos, con su propia suite de pruebas separada como ejercicio de testing.",
+      "highlights": [
+        "CRUD completo sobre recursos de catálogo",
+        "Suite de pruebas con Vitest y supertest cubriendo los endpoints principales"
+      ],
+      "stack": ["Node.js", "Vitest", "Supertest"],
+      "links": [],
+      "featured": false
+    }
+  ],
+  "education": [
+    {
+      "period": "2026 — proyección 2028",
+      "title": "Bachillerato en Informática Empresarial",
+      "place": "Universidad de Costa Rica, Sede Guanacaste",
+      "description": "Cursos en desarrollo web, ingeniería de software, y análisis de sistemas. Gestioné directamente un levantamiento de requisitos para cursar Economía de la Computación mientras retomo Métodos Numéricos."
+    },
+    {
+      "period": "En curso",
+      "title": "Ingeniería de Software (IF-6100/IF-7100)",
+      "place": "UCR",
+      "description": "Proyecto BovWeight CR como caso real: SOLID aplicado a código de producción, patrones de diseño (Factory Method, Repository, Observer, Strategy), diagramas de secuencia UML y CI/CD."
+    },
+    {
+      "period": "En curso",
+      "title": "Multimedios (IF7102)",
+      "place": "UCR",
+      "description": "Proyecto Ruta del Sabor: Web Components nativos, Shadow DOM y arquitectura sin frameworks, además de laboratorios de testing con Vitest."
+    }
+  ],
+  "skills": [
+    { "group": "Frontend", "items": ["Vue", "React", "Web Components", "Shadow DOM", "Vite", "Tailwind CSS"] },
+    { "group": "Backend", "items": ["Laravel", "PHP", "Node.js", "REST APIs"] },
+    { "group": "Móvil", "items": ["Ionic", "Vue"] },
+    { "group": "Datos & ML", "items": ["Python", "Flask", "YOLOv8"] },
+    { "group": "Testing", "items": ["Vitest", "Supertest", "PHPUnit"] },
+    { "group": "DevOps & herramientas", "items": ["Git", "GitHub Actions", "Claude Code", "VS Code", "PowerShell"] }
+  ]
+}
